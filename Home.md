@@ -13,8 +13,11 @@ The image below demonstrates an example of how joint coordinates from video foot
 Form:
 The proper form for throwing a good spiral can be simplified into 4 main stages [3]:
 Late cocking phase: This phase involves the player pulling back their elbow before the throw. The elbow should be at shoulder height at the end of this phase.
+
 Acceleration Phase: In this phase the player would want to ensure that the elbow and the wrist are moving in line as the wrist moves up and forward before the release of the ball. This phase ends when the ball is released.
+
 Deceleration Phase: The ball should be released at the ideal incident angle for the desired distance. The wrist should snap down when the ball leaves the hand to maximize spin.
+
 Follow through: The arm should come down and across the body toward the opposite hip. Proper follow through helps to avoid rapid deceleration and reduce force put on the shoulder. 
 
 Incident Angle:
